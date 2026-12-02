@@ -1,0 +1,77 @@
+# ============================================================================
+# 1. Private Instructor Workspace, Authoring, Solutions & Grading
+# ============================================================================
+_instructor/
+**/_authoring/
+**/solutions/
+**/exams/
+**/*_solution*
+**/*_solutions*
+**/*_corrige*
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.nav
+*.snm
+*.vrb
+
+# ============================================================================
+# 2. Raw Video / Audio Recordings (share streaming links in videos/README.md)
+# ============================================================================
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.m4v
+*.mp3
+*.wav
+*.flac
+
+# ============================================================================
+# 3. Generated Lab Datasets, Checkpoints & Experiment Results
+# ============================================================================
+lessons/**/data/*
+!lessons/**/data/.gitkeep
+lessons/**/results/*
+!lessons/**/results/.gitkeep
+
+# Large ML model checkpoints (for future DL / CNN / RL labs)
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+*.safetensors
+
+# ============================================================================
+# 4. Python, Jupyter, Virtual Environments & OS/IDE Files
+# ============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+.venv/
+venv/
+env/
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*~

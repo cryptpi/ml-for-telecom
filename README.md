@@ -2,7 +2,7 @@
 
 **Institution:** Université Ibn Tofaïl — Faculté des Sciences, Kénitra  
 **Program:** Master S3  
-**Instructor:** Moussa Moussaoui (`moussa.moussaoui@uit.ac.ma`)  
+**Instructor:** Moussa Moussaoui   
 **Official Syllabus:** [`syllabus/module_s3_syllabus.pdf`](syllabus/module_s3_syllabus.pdf) · **Reading List:** [`resources/README.md`](resources/README.md)
 
 > Official course repository containing lecture notes, tutorials (**TD**), hands-on coding labs (**TP**), video lecture indexes, curated research readings, and Capstone Project guidelines for **Machine Learning for Telecommunications Systems**.
